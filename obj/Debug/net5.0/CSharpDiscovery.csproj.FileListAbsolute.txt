@@ -1,0 +1,4 @@
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net5.0\CSharpDiscovery.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net5.0\CSharpDiscovery.AssemblyInfoInputs.cache
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net5.0\CSharpDiscovery.AssemblyInfo.cs
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net5.0\CSharpDiscovery.csproj.CoreCompileInputs.cache
