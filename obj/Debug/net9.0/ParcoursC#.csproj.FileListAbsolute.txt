@@ -1,0 +1,14 @@
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net9.0\ParcoursC#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net9.0\ParcoursC#.AssemblyInfoInputs.cache
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net9.0\ParcoursC#.AssemblyInfo.cs
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net9.0\ParcoursC#.csproj.CoreCompileInputs.cache
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\bin\Debug\net9.0\ParcoursC#.exe
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\bin\Debug\net9.0\ParcoursC#.deps.json
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\bin\Debug\net9.0\ParcoursC#.runtimeconfig.json
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\bin\Debug\net9.0\ParcoursC#.dll
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\bin\Debug\net9.0\ParcoursC#.pdb
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net9.0\ParcoursC#.dll
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net9.0\refint\ParcoursC#.dll
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net9.0\ParcoursC#.pdb
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net9.0\ParcoursC#.genruntimeconfig.cache
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net9.0\ref\ParcoursC#.dll
