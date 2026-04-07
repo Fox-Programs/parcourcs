@@ -1,0 +1,14 @@
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net9.0\CSharpDiscovery.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net9.0\CSharpDiscovery.AssemblyInfoInputs.cache
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net9.0\CSharpDiscovery.AssemblyInfo.cs
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net9.0\CSharpDiscovery.csproj.CoreCompileInputs.cache
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\bin\Debug\net9.0\CSharpDiscovery.exe
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\bin\Debug\net9.0\CSharpDiscovery.deps.json
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\bin\Debug\net9.0\CSharpDiscovery.runtimeconfig.json
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\bin\Debug\net9.0\CSharpDiscovery.dll
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\bin\Debug\net9.0\CSharpDiscovery.pdb
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net9.0\CSharpDiscovery.dll
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net9.0\refint\CSharpDiscovery.dll
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net9.0\CSharpDiscovery.pdb
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net9.0\CSharpDiscovery.genruntimeconfig.cache
+C:\Users\alexi\Desktop\Programmation\B2 CYBERINFO\ParcoursC#\obj\Debug\net9.0\ref\CSharpDiscovery.dll
