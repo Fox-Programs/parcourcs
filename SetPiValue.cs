@@ -4,7 +4,7 @@
     {
         public static float SetPiValue(float pi)
         {
-            return (float)Math.Round(pi, 2);
+            return 3.14159f;
         }
     }
 }
