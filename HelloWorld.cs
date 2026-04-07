@@ -1,5 +1,4 @@
 ﻿using System;
-using CSharpDiscovery.Quest01;
 
 namespace TestCSharp
 {
