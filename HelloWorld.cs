@@ -1,12 +1,10 @@
-﻿using System;
-
-namespace TestCSharp
+﻿namespace CSharpDiscovery.Quest01
 {
-    class Program
+    public class HelloWorld_Exercice
     {
-        static void Main(string[] args)
+        public static string HelloWorld()
         {
-            Console.WriteLine(HelloWorld_Exercice.HelloWorld());
+            return  "Hello World !";
         }
     }
 }
