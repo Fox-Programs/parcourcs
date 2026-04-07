@@ -4,7 +4,7 @@
     {
         public static float SetPiValue(float pi)
         {
-            return pi:F5
+            return pi:F5;
         }
     }
 }
