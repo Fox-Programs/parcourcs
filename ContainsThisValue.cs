@@ -1,5 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
 
 namespace CSharpDiscovery.Quest02
 {
@@ -7,8 +6,7 @@ namespace CSharpDiscovery.Quest02
     {
         public static bool ContainsThisValue(int[] tab, int value)
         {
-            List<int> list = tab.ToList();
-            return list.Contains(value);
+            return Array.BinarySearch(tab, value) > 0;
         }
     }
 }
