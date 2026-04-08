@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Globalization;
 
 namespace CSharpDiscovery.Quest02
 {
@@ -6,7 +7,10 @@ namespace CSharpDiscovery.Quest02
     {
         public static DateTime FromStringToDateTime(string dateStr)
         {
-            return DateTime.Parse(dateStr);
+            var dateString = dateStr;
+            var format = "dd/MM/yyyy HH:mm";
+            var provider = new CultureInfo("fr-FR");
+            return DateTime.ParseExact(dateString, format, provider);
         }
     }
 }
