@@ -4,6 +4,10 @@
     {
         public static int? FindLastIndex(int[] tab, int a)
         {
+            if (tab == null || a == null)
+            {
+                return null;
+            }
             for (int i = tab.Length - 1; i >= 0; i--)
             {
                 if (tab[i] == a)
