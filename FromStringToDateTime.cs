@@ -1,4 +1,6 @@
-﻿namespace CSharpDiscovery.Quest02
+﻿using System;
+
+namespace CSharpDiscovery.Quest02
 {
     public class FromStringToDateTime_Exercice
     {
