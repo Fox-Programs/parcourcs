@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Generic;
 
 namespace CSharpDiscovery.Quest02
 {
@@ -6,7 +7,8 @@ namespace CSharpDiscovery.Quest02
     {
         public static bool ContainsThisValue(int[] tab, int value)
         {
-            return tab.Contains(value);
+            List<int> list = tab.ToList();
+            return list.Contains(value);
         }
     }
 }
