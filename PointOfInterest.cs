@@ -28,5 +28,10 @@ namespace CSharpDiscovery.Quest03
             string formatName = Name.Replace(" ", "+");
             return string.Format(GoogleMapsUrlTemplate, formatName, Latitude, Longitude);
         }
+
+        public override string ToString()
+        {
+            return string.Format("{0} (Lat={1}, Long={2})",  Name, Latitude, Longitude);
+        }
     }
 }
