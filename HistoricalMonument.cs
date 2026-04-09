@@ -8,9 +8,9 @@
         
         public HistoricalMonument(string Name, double Latitude, double Longitude, int BuildYear)
         {
-            Latitude = Latitude;
-            Longitude = Longitude;
-            Name = Name;
+            this.Latitude = Latitude;
+            this.Longitude = Longitude;
+            this.Name = Name;
             this.BuildYear = BuildYear;
         }
 
