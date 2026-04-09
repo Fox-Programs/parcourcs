@@ -4,11 +4,8 @@
     {
         public int BuildYear { get; set; }
 
-        public HistoricalMonument()
-        {
-
-        }
-
+        public HistoricalMonument() : base() {}
+        
         public HistoricalMonument(string Name, double Latitude, double Longitude, int BuildYear)
         {
             Latitude = Latitude;
