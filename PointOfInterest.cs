@@ -1,4 +1,6 @@
-﻿namespace CSharpDiscovery.Quest03
+﻿using System;
+
+namespace CSharpDiscovery.Quest03
 {
     public class PointOfInterest
     {
@@ -19,6 +21,11 @@
             Name = _Name;
             Latitude = _Latitude;
             Longitude = _Longitude;
+        }
+
+        public string GetGoogleMapsUrl()
+        {
+            return string.Format(GoogleMapsUrlTemplate, Name, Latitude, Longitude);
         }
     }
 }
