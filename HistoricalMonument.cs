@@ -1,4 +1,6 @@
-﻿namespace CSharpDiscovery.Quest03
+﻿using System;
+
+namespace CSharpDiscovery.Quest03
 {
     public class HistoricalMonument : PointOfInterest
     {
