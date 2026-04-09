@@ -25,7 +25,8 @@ namespace CSharpDiscovery.Quest03
 
         public string GetGoogleMapsUrl()
         {
-            return string.Format(GoogleMapsUrlTemplate, Name, Latitude, Longitude);
+            string formatName = Name.Replace(" ", "+");
+            return string.Format(GoogleMapsUrlTemplate, formatName, Latitude, Longitude);
         }
     }
 }
