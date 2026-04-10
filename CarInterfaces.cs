@@ -1,13 +1,13 @@
 ﻿namespace CSharpDiscovery.Quest04
 {
-    interface IThermalCar
+    public interface IThermalCar
     {
         int FuelLevel { get; set; }
         void FillUp();
         int GetFuelLevel();
     }
 
-    interface IElectricCar
+    public interface IElectricCar
     {
         int BatteryLevel { get; set; }
         void Recharge();
