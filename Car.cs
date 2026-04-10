@@ -6,9 +6,10 @@
         public Car() : base()
         {
             Brand = "Unknown";
+            Model = "Unknown";
         }
 
-        public Car(string Model, string brand, string color, int currentSpeed = 0) : base(brand, color, currentSpeed) {this.Model = Model;}
+        public Car(string Model, string Brand, string Color, int CurrentSpeed = 0) : base(Brand, Color, CurrentSpeed) {this.Model = Model;}
         public override string ToString()
         {
             return $"{Color} {Brand} {Model}";
