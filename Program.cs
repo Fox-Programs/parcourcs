@@ -1,4 +1,5 @@
-﻿using CSharpDiscovery.Quest04;
+﻿using System;
+using CSharpDiscovery.Quest04;
 
 namespace TestCSharp
 {
